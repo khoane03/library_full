@@ -1,0 +1,31 @@
+server:
+    port: 8686
+    servlet:
+        context-path: /api/v1
+spring:
+    application:
+        name: Library-Management
+    datasource:
+        driverClassName: org.postgresql.Driver
+        url: ${URL}
+        username: ${USERNAME}
+        password: ${PASSWORD}
+    jpa:
+        database: POSTGRESQL
+        database-platform: org.hibernate.dialect.PostgreSQLDialect
+        show-sql: false
+        generate-ddl: false
+        open-in-view: false
+        hibernate:
+            ddl-auto: update
+logging:
+  level: 
+    org.hibernate: ERROR
+    com.zaxxer.hikari: ERROR
+define:
+  admin_username: Admin00
+  admin_password: Admin00@
+  secret_key: F9P36IUYgI+j5DabQkgPZe0OG3Ft30ZLs8UF3V62LHyKoD3UC4iUjLl+/HfkZ9thuv3e2VWTI2xECxVSlTCLAA==
+  access_exp_time: 300000 
+  refresh_exp_time: 1296000000
+  domain: http://localhost:5173
